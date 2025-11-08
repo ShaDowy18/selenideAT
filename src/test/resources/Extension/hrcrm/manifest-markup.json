@@ -1,0 +1,30 @@
+{
+    "author": "Technoserv Consulting",
+    "background": {
+        "persistent": false
+      , "scripts": ["background.js", "jquery-3.4.1.js"]
+    },
+    "browser_action": {
+        "default_title": "Отправить в TalentForce"
+      , "default_icon": "icon_128.png"
+    },
+    "description": "Модуль системы автоматизации рекрутмента на предприятии",
+    "homepage_url": "http://talentforce.ru/",
+    "icons": {
+        "128": "icon_128.png"
+    },
+    "manifest_version": 2,
+    "name": "TechnoServ Consulting HR Assistant",
+    "options_page": "options.html",
+    "permissions": ["<all_urls>", "contextMenus", "tabs", "activeTab" ],
+    "short_name": "HR Assistant",
+    "version": "2020.11.27.00073",
+    "app": {
+        "urls": [
+            "http://talentforce.ru/"
+        ],
+        "launch": {
+            "web_url": "http://talentforce.ru/"
+        }
+    }
+}

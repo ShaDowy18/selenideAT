@@ -1,0 +1,218 @@
+{
+  "id": 37195009,
+  "is_published": true,
+  "position": "Ведущий специалист по тестированию",
+  "birth_year_at": 1995,
+  "birth_at": "1995-01-01",
+  "published_at": "2025-03-24T08:43:36+0300",
+  "updated_at": "2025-08-25T09:49:12+0300",
+  "photo": {
+    "url_original": "",
+    "url_small": "",
+    "url_medium": ""
+  },
+  "first_name": "Петр",
+  "last_name": "Иванов",
+  "middle_name": "",
+  "full_name": "Петр Иванов",
+  "gender": "male",
+  "salary": null,
+  "region": {
+    "id": 297,
+    "name": "Москва",
+    "name_case_loct": "Москвы",
+    "name_case_gent": "Москвы",
+    "domain": "moscow",
+    "tree_path_ids": [
+      296,
+      297
+    ],
+    "type_id": 2,
+    "is_big_city": false,
+    "has_subway": false,
+    "geopoint": {
+      "latitude": 54.629148,
+      "longitude": 39.735243
+    },
+    "parent_region_name": null
+  },
+  "phone": "+2 980 8080808",
+  "email": "testqa.test@test.qatest.com",
+  "experience_total": 10,
+  "experiences": [
+    {
+      "id": 49441681,
+      "started_at": "2020-10-01",
+      "finished_at": null,
+      "company_name": "T1Консалтинг",
+      "position": "Специалист по тестированию",
+      "city": "Москва",
+      "comment": "Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение "
+    }
+  ],
+  "education_level": null,
+  "educations": [
+    {
+      "id": 26812935,
+      "name": "Тестовоое значение",
+      "speciality": "Тестовоое значение",
+      "finished_at": 2015,
+      "level": {
+        "id": 8,
+        "name": "высшее (специалист)"
+      }
+    }
+  ],
+  "citizenship": {
+    "country_id": 1,
+    "country": {
+      "id": 1,
+      "name": "Россия",
+      "is_permission_required": false
+    },
+    "has_permission": true
+  },
+  "subway_stations": [],
+  "subway_desired_stations": [],
+  "skills": [
+    {
+      "id": 312,
+      "name": "HTML"
+    },
+    {
+      "id": 1089,
+      "name": "SQL"
+    },
+    {
+      "id": 2550,
+      "name": "JSON"
+    },
+    {
+      "id": 6868,
+      "name": "Oracle Siebel CRM"
+    },
+    {
+      "id": 10601,
+      "name": "Atlassian Jira"
+    },
+    {
+      "id": 11206,
+      "name": "XML"
+    },
+    {
+      "id": 78778,
+      "name": "SoapUI"
+    },
+    {
+      "id": 107117,
+      "name": "Postman"
+    },
+    {
+      "id": 976556,
+      "name": "SuiteCRM"
+    }
+  ],
+  "languages": [
+    {
+      "id": 1,
+      "name": "Английский",
+      "level": {
+        "id": 2,
+        "name": "средний"
+      },
+      "language_id": 18513903
+    }
+  ],
+  "native_language": {
+    "id": 59,
+    "name": "Русский"
+  },
+  "schedules": [
+    {
+      "id": 1,
+      "name": "полный рабочий день",
+      "name_case": "на полный рабочий день"
+    }
+  ],
+  "work_schedules": [
+    {
+      "id": 1,
+      "name": "Полный день"
+    }
+  ],
+  "work_hours": [],
+  "employments": [],
+  "moderator_status": "approved",
+  "driver_license_classes": [],
+  "has_personal_car": false,
+  "is_married": true,
+  "has_children": true,
+  "specializations": [],
+  "is_ready_business_trips": false,
+  "relocation": {
+    "is_ready": false,
+    "regions": []
+  },
+  "work_regions": {
+    "regions": [
+      {
+        "id": 297,
+        "name": "Москва",
+        "name_case_loct": "Москвы",
+        "name_case_gent": "Москвы",
+        "domain": "moscow",
+        "tree_path_ids": [
+          296,
+          297
+        ],
+        "type_id": 2,
+        "is_big_city": false,
+        "has_subway": false,
+        "geopoint": {
+          "latitude": 54.629148,
+          "longitude": 39.735243
+        },
+        "parent_region_name": null
+      },
+      {
+        "id": 3,
+        "name": "Москва",
+        "name_case_loct": "Москве",
+        "name_case_gent": "Москвы",
+        "domain": "www",
+        "tree_path_ids": [
+          3
+        ],
+        "type_id": 2,
+        "is_big_city": false,
+        "has_subway": true,
+        "geopoint": {
+          "latitude": 55.75396,
+          "longitude": 37.620393
+        },
+        "parent_region_name": null
+      }
+    ]
+  },
+  "additional_information": "",
+  "certificates": [],
+  "portfolios": [],
+  "visibility": "responded",
+  "is_hidden_surname": false,
+  "is_express_resume": false,
+  "is_hidden_birthdate": false,
+  "is_hidden_personal": false,
+  "is_hidden_last_workplace": false,
+  "is_enabled_autoresponse": false,
+  "is_available_autoresponse": true,
+  "is_autoresponse_limited": false,
+  "contacts": {
+    "phone": {
+      "id": 38601304,
+      "value": "+2 898 9090909",
+      "is_confirmed": false
+    },
+    "email": null
+  },
+  "is_sbol": false
+}

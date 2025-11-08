@@ -1,0 +1,90 @@
+<div class="mozaik-inner" style="max-width: 600px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px 30px; margin: 0px auto; width: 600px; background-color: rgb(250, 250, 250); position: relative;">
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		$hrpac_candidates^name, здравствуйте!
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			Ваши данные:
+		</strong>
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Пол: $hrpac_candidates^gender
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Дата рождения: $hrpac_candidates^birth_date
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Гражданство: $hrpac_candidates^nationality
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Локация: $hrpac_candidates^city
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Средства связи: $hrpac_candidates_varlink_means_of_communication_link^value
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			Опыт работы:
+		</strong>
+			<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			нач. периода: $hrpac_candidates_varlink_experience_rs^period_begin
+			<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			конец периода: $hrpac_candidates_varlink_experience_rs^period_end
+			<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Период: $hrpac_candidates_varlink_experience_rs^period_length
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+			Компания: $hrpac_candidates_varlink_experience_rs^company_name
+			<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			Должность: $hrpac_candidates_varlink_experience_rs^post
+			<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Описание опыта работы: $hrpac_candidates_varlink_experience_rs^post_desc
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			Желаемая ЗП:
+		</strong> $hrpac_candidates^salary
+					<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+					Валюта: $hrpac_candidates^currency_id
+					<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+				Тип: $hrpac_candidates^income_type
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+			Повышение квалификации:
+		</strong>
+					<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+					Организация: $hrpac_candidates_varlink_skills_training_rs^organization
+					<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+					Название курса: $hrpac_candidates_varlink_skills_training_rs^course_name
+					<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+					Год окончания: $hrpac_candidates_varlink_skills_training_rs^year_of_graduation
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Образование:
+		</strong>
+						<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+						Учебное заведение: $hrpac_candidates_varlink_education_rs^university
+						<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+						Специализация: $hrpac_candidates_varlink_education_rs^specialization
+						<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+						Год окончания: $hrpac_candidates_varlink_education_rs^year_of_graduation
+						<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+					Уровень образования: $hrpac_candidates_varlink_education_rs^education_lvl
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+			<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Владение языком:
+		</strong> $hrpac_candidates_varlink_hrpac_lanquage_proficiency_link^language_proficiency
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		Уровень: $hrpac_candidates_varlink_hrpac_lanquage_proficiency_link^language_proficiency_lvl
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Навыки:
+		</strong> $hrpac_candidates_varlink_hrpac_candidates_resume^skills_ids
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+		Теги:
+		</strong>$hrpac_candidates_varlink_hrpac_candidates_hrpack_tags^name
+	</p>
+</div>

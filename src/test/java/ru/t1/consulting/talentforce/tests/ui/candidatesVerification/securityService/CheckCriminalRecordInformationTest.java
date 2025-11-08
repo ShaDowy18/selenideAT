@@ -1,0 +1,75 @@
+package ru.t1.consulting.talentforce.tests.ui.candidatesVerification.securityService;
+
+import io.qameta.allure.*;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import ru.t1.consulting.talentforce.api.service.candidate.CandidateVacancyApi;
+import ru.t1.consulting.talentforce.api.testdata.CandidateQuestionnaireApiManager;
+import ru.t1.consulting.talentforce.db.model.CandidateModel;
+import ru.t1.consulting.talentforce.db.model.UserModel;
+import ru.t1.consulting.talentforce.db.model.VacancyModel;
+import ru.t1.consulting.talentforce.pages.candidateQuestionnaire.CandidateQuestionnaireDetailViewPage;
+import ru.t1.consulting.talentforce.testdata.entitiesManager.CandidateManager;
+import ru.t1.consulting.talentforce.tests.BaseTest;
+import ru.t1.consulting.talentforce.utils.annotation.Priority;
+import ru.t1.consulting.talentforce.utils.annotation.PriorityLevel;
+import ru.t1.consulting.talentforce.utils.annotation.Ui;
+
+import static ru.t1.consulting.talentforce.pages.candidateQuestionnaire.CandidateQuestionnaireDetailViewPage.BlockName.YOURSELF;
+import static ru.t1.consulting.talentforce.pages.candidatesVerification.BoardVerificationStagesPage.BoardsPages.SECURITY;
+import static ru.t1.consulting.talentforce.steps.LoginSteps.openPage;
+import static ru.t1.consulting.talentforce.testdata.entitiesManager.CandidateManager.VerificationStage.PENDING_VERIFICATION;
+
+@Ui
+@Owner("slavrentev")
+@TmsLink("HRCRM-4791")
+@Priority(PriorityLevel.HIGH)
+@Epic("Проверка кандидатов")
+@Feature("Проверка СБ")
+@DisplayName("Информация о судимости в анкете кандидата")
+public class CheckCriminalRecordInformationTest extends BaseTest {
+
+    private VacancyModel vacancy;
+    private CandidateModel candidate;
+    private UserModel user;
+    private String idQuestionnaire;
+
+    @BeforeEach
+    @Step("Подготовка тестовых данных")
+    public void setUp() {
+        user = userManager.createAdmin();
+        candidate = candidateManager.createCandidate();
+        vacancy = vacancyManager.createVacancy();
+        new CandidateVacancyApi(user).addCandidateToVacancy(candidate.getId(), vacancy.getId());
+        candidateManager.setStage(candidate, vacancy, CandidateManager.SelectionStage.SECURITY_SERVICE);
+        idQuestionnaire = sql.getIdCandidateQuestionnaire(candidate.getId(), SECURITY);
+        new CandidateQuestionnaireApiManager().fillingSecurityQuestionnaire(candidate);
+    }
+
+    @AfterEach
+    @Step("Удаление тестовых данных")
+    public void cleanUp() {
+        candidateManager.deleteCandidate(candidate);
+        vacancyManager.deleteVacancy(vacancy);
+        userManager.deleteUser(user);
+    }
+
+    @Test
+    @AllureId("320")
+    @DisplayName("ТК. Информация о судимости")
+    public void checkCriminalInformation() {
+        openPage(user, CandidateQuestionnaireDetailViewPage.class, idQuestionnaire)
+                .checkStageSecurity(PENDING_VERIFICATION)
+                .checkValueFieldQuestionnaire("Возбуждались ли в отношении Вас дела об уголовной, административной или иной ответственности?", "Да", YOURSELF)
+                .checkValueFieldQuestionnaire("Когда и за что?", "За пост Вконтакте", YOURSELF)
+                .checkValueFieldQuestionnaire("Возбуждались ли в отношении Ваших близких родственников дела об уголовной, административной или иной ответственности?", "Да", YOURSELF)
+                .checkValueFieldQuestionnaire("Кто, когда и за что?", "За пост Вконтакте", YOURSELF)
+                .checkFieldHighlighting("Возбуждались ли в отношении Вас дела об уголовной, административной или иной ответственности?")
+                .checkFieldHighlighting("Когда и за что?")
+                .checkFieldHighlighting("Кто, когда и за что?")
+                .checkFieldHighlighting("Возбуждались ли в отношении Вас дела об уголовной, административной или иной ответственности?");
+
+    }
+}

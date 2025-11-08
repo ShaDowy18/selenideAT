@@ -1,0 +1,14 @@
+<p style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:22.4px;color:#444444;padding:0px;margin:0px;">
+	<span style="font-size:13.3333px;font-family:Arial, Helvetica, sans-serif;line-height:21.3333px;color:rgb(68,68,68);padding:0px;margin:0px auto;">
+		<span style="font-family:Arial, Helvetica, sans-serif;line-height:14px;color:rgb(68,68,68);padding:0px;margin:0px auto;font-size:14px;">АТ_ВакансияKEY 
+		</span>
+		<span style="font-family:Arial, Helvetica, sans-serif;line-height:29.8667px;color:rgb(0,136,255);padding:0px;margin:0px auto;font-size:14px;">
+			<a style="font-family:Arial, Helvetica, sans-serif;line-height:22.4px;color:rgb(0,136,255);padding:0px;margin:0px auto;font-size:14px;" href="url/vacancies/$hrpac_vacancy_id">
+				<span style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:22.4px;padding:0px;margin:0px auto;color:rgb(0,136,255);">$hrpac_vacancy^name
+				</span> 
+			</a>
+		</span>
+		<span style="font-family:Arial, Helvetica, sans-serif;line-height:29.8667px;color:rgb(68,68,68);padding:0px;margin:0px auto;font-size:14px;">переведена в статус "На паузе"
+		</span>
+	</span>
+</p>

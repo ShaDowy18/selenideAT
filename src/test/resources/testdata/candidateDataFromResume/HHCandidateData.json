@@ -1,0 +1,202 @@
+{
+  "last_name": "Иванов-Автотест",
+  "first_name": "Петр",
+  "middle_name": "Сидорович",
+  "title": "Автоматизатор",
+  "created_at": "2023-11-24T09:32:36+0300",
+  "updated_at": "2025-08-04T11:28:38+0300",
+  "area": {
+    "id": "1",
+    "name": "Москва",
+    "url": "https://api.hh.ru/"
+  },
+  "age": 36,
+  "gender": {
+    "id": "male",
+    "name": "Мужской"
+  },
+  "salary": null,
+  "photo": null,
+  "total_experience": null,
+  "certificate": [],
+  "owner": {
+    "id": "63754727",
+    "comments": {
+      "url": "https://api.hh.ru/",
+      "counters": {
+        "total": 3
+      }
+    }
+  },
+  "platform": {
+    "id": "headhunter"
+  },
+  "employment_form": [
+    {
+      "id": "FULL",
+      "name": "Постоянная работа"
+    }
+  ],
+  "work_format": [
+    {
+      "id": "ON_SITE",
+      "name": "На месте работодателя"
+    }
+  ],
+  "real_id": "211695383",
+  "resume_locale": {
+    "id": "RU",
+    "name": "Русский"
+  },
+  "skills": "Тестовое значение",
+  "citizenship": [
+    {
+      "id": "113",
+      "name": "Россия",
+      "url": "https://api.hh.ru/areas/113"
+    }
+  ],
+  "work_ticket": [
+    {
+      "id": "113",
+      "name": "Россия",
+      "url": "https://api.hh.ru/areas/113"
+    }
+  ],
+  "birth_date": "1988-09-02",
+  "education": {
+    "level": {
+      "id": "higher",
+      "name": "Высшее"
+    },
+    "primary": [
+      {
+        "id": "347062978",
+        "name": "Тестовое значение",
+        "organization": null,
+        "result": null,
+        "year": 2016,
+        "university_acronym": "Тестовое значение",
+        "name_id": "40377",
+        "organization_id": null,
+        "result_id": null,
+        "education_level": {
+          "id": "higher",
+          "name": "Высшее"
+        }
+      }
+    ],
+    "additional": [
+      {
+        "id": "106546393",
+        "name": "Иванов-Автотест Петр Сидорович",
+        "organization": "Тестовое значение",
+        "result": "Тестовое значение",
+        "year": 2025
+      }
+    ],
+    "attestation": [],
+    "elementary": []
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  },
+  "employments": [
+    {
+      "id": "full",
+      "name": "Полная занятость"
+    }
+  ],
+  "experience": [],
+  "language": [
+    {
+      "id": "rus",
+      "name": "Русский",
+      "level": {
+        "id": "l1",
+        "name": "Родной"
+      }
+    }
+  ],
+  "metro": null,
+  "recommendation": [],
+  "relocation": {
+    "type": {
+      "id": "no_relocation",
+      "name": "не могу переехать"
+    },
+    "area": [],
+    "district": []
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "schedules": [
+    {
+      "id": "fullDay",
+      "name": "Полный день"
+    }
+  ],
+  "site": [],
+  "travel_time": {
+    "id": "any",
+    "name": "Не имеет значения"
+  },
+  "business_trip_readiness": {
+    "id": "never",
+    "name": "не готов к командировкам"
+  },
+  "paid_services": [],
+  "portfolio": [],
+  "skill_set": [
+    "PHP",
+    "MySQL",
+    "Git",
+    "HTML",
+    "SQL"
+  ],
+  "favorited": false,
+  "has_vehicle": true,
+  "driver_license_types": [],
+  "view_without_contacts_reason": null,
+  "contact": [
+    {
+      "value": {
+        "country": "7",
+        "city": "090",
+        "number": "0090909",
+        "formatted": "+7 090 009-09-09"
+      },
+      "type": {
+        "id": "cell",
+        "name": "Мобильный телефон"
+      },
+      "preferred": false,
+      "comment": null,
+      "contact_value": "+7 090 009-09-09",
+      "kind": "phone",
+      "need_verification": false,
+      "verified": true
+    },
+    {
+      "type": {
+        "id": "email",
+        "name": "Эл. почта"
+      },
+      "value": "testqa.test@test.qatest.com",
+      "preferred": false,
+      "contact_value": "testqa.test@test.qatest.com",
+      "kind": "email"
+    }
+  ],
+  "specialization": [],
+  "professional_roles": [
+    {
+      "id": "96",
+      "name": "Программист, разработчик"
+    }
+  ],
+  "tags": []
+}

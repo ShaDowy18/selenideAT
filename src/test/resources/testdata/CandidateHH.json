@@ -1,0 +1,59 @@
+{
+  "entryPoint": "plugin",
+  "action": "resumeUpload",
+  "source": "hh.ru",
+  "person": {
+    "photo": "https://hhcdn.ru/photo/573458866.jpeg?t=1608818504&h=KX46_BkCkrchferIhKv11w",
+    "last_name": "Воробьев",
+    "first_name": "Яков",
+    "middle_name": "Ярославович",
+    "gender": "MALE",
+    "birth_date": "1992-05-15",
+    "location": "Усмань",
+    "specialty": "BACK-END",
+    "experience": "23 года",
+    "salary": "500",
+    "currency_id": "EUR",
+    "resume_date_upd": "2020-12-14 04:17",
+    "resume_url": "https://voronezh.hh.ru/resume",
+    "resume_text": "&lt;div id=&quot;HH-React-Root&quot;&gt;&lt;/div&gt",
+    "last_work": "Freelance",
+    "last_post": "Архитектор-разработчик",
+    "contacts": [
+      {
+        "data": "79505432109",
+        "type": "phone"
+      }
+    ],
+    "jobs": [
+      {
+        "period_begin": "2017-01-01",
+        "period_end": "2019-12-01",
+        "company_name": "Freelance",
+        "company_city": "Воронежская область",
+        "company_site": "freelance.ru",
+        "company_industry": "Информационные технологии, etc.",
+        "post": "Архитектор-разработчик",
+        "post_desc": "проектирование и разработка информационно-аналитических систем"
+      }
+    ],
+    "comments": [
+      {
+        "text": "Test",
+        "author": "Прохор",
+        "date": "2020-02-22"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Oracle SOA Suite"
+      },
+      {
+        "name": "DB"
+      }
+    ],
+    "self_response": "0",
+    "vacancy": "714e67b7-9984-edeb-e4be-600526d14370",
+    "comment": "тест"
+  }
+}

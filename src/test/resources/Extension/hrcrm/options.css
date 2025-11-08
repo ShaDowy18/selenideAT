@@ -1,0 +1,50 @@
+@CHARSET "UTF-8";
+
+/*  ##############################################################################################
+    ТАБЛИЦЫ СТИЛЕЙ                                                                              ##
+    2021.01.18.00075                                                                            ##
+    ##############################################################################################
+*/
+
+body            { background-color: #EEEEEE; font-family: Verdana, Tahoma; font-size: 10pt; }
+
+buttons, input  { font: inherit; }
+
+label           { display: block; font-weight: bold; padding: 4px; }
+label.ctrl      { display: block; font-weight: normal; vertical-align: middle; }
+label > *       { display: inline-block; vertical-align: middle; }
+
+a               { color: #729FCF; }
+
+div.menu        { background: #E6E6E6; box-sizing: border-box; margin: 20px auto; padding: 7px; width: 700px; -webkit-border-radius: 7px; -webkit-box-shadow: 0px 0px 5px #8EC2EB; }
+
+div.buttons                     { text-align: center; }
+div.buttons input[type=button],
+div.buttons button              { width: 140px; }
+
+
+/*  СПИСОК КОНТРОЛЛЕРОВ  */
+div.list                        { background-color: #FFFFFF; border: 1px solid rgb(172,172,172); height: 150px; overflow: auto; }
+div.list > div.item             { border: 1px solid rgb(250,250,250); cursor: pointer; padding: 2px 6px; position: relative; }
+div.list > div.item:hover       { background-color: #F0F0F0; border: 1px solid rgb(200,200,200); }
+div.list > div.item.selected    { background-color: #80D0FF; border: 1px solid rgb(100,150,200); }
+div.list > div.item > *         { display: inline-block; vertical-align: top; }
+
+div.item_insert > *             { box-sizing: border-box; display: inline-block; height: 25px; vertical-align: middle; }
+
+
+input[name="edit_controller"]   { width: calc(100% - 25px); }
+
+button[name="button_insert"]    { width: 25px; }
+
+span.drop                       { float: right; height: 14px; width: 14px; position: relative; }
+span.drop:before                { border: 1px solid #E0E0E0; border-radius: 7px; color: #D0D0D0; content: 'x'; display: inline-block; font-size: 10px; height: 14px; position: absolute; text-align: center; width: 14px; }
+span.drop:hover:before          { background-color: #999; border-color: #999; color: #FFF; }
+
+
+
+div.options > div > *           { display: inline-block; vertical-align: middle; }
+
+span.mark                       { width: 260px; }
+
+/*                                       */

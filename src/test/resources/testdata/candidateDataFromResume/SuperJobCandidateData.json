@@ -1,0 +1,229 @@
+{
+  "id": 53054147,
+  "last_profession": "Специалист по тестированию",
+  "payment": 130000,
+  "currency": "rub",
+  "birthday": 12,
+  "birthmonth": 3,
+  "birthyear": 1995,
+  "hide_birthday": false,
+  "age": 30,
+  "metro": [],
+  "address": null,
+  "citizenship": null,
+  "published": {
+    "id": 0,
+    "title": "Закрытый доступ"
+  },
+  "draft": false,
+  "photo": "",
+  "photo_sizes": {
+    "small": "",
+    "medium": "",
+    "large": ""
+  },
+  "moveable": true,
+  "agreement": false,
+  "receive_sms": false,
+  "moveable_towns": [
+    {
+      "id": 4,
+      "title": "Москва"
+    },
+    {
+      "id": 14,
+      "title": "Санкт-Петербург"
+    },
+    {
+      "id": 852,
+      "title": "Солнечногорск"
+    },
+    {
+      "id": 878,
+      "title": "Подольск"
+    },
+    {
+      "id": 2660,
+      "title": "Совхоз им. Ленина"
+    }
+  ],
+  "type_of_work": {
+    "id": 6,
+    "title": "Полная"
+  },
+  "place_of_work": {
+    "id": 2,
+    "title": "Удалённая работа (на дому)"
+  },
+  "education": {
+    "id": 2,
+    "title": "Высшее"
+  },
+  "children": {
+    "id": 0,
+    "title": "Не важно"
+  },
+  "business_trip": {
+    "id": 2,
+    "title": "Готов"
+  },
+  "maritalstatus": null,
+  "languages": [],
+  "driving_licence": [
+    "B"
+  ],
+  "catalogues": [
+    {
+      "id": 33,
+      "title": "IT, Интернет, связь, телеком",
+      "key": 33,
+      "positions": [
+        {
+          "id": 56,
+          "title": "Тестирование, QA",
+          "key": 56
+        }
+      ]
+    }
+  ],
+  "town": {
+    "id": 217,
+    "title": "Москва",
+    "declension": "в Москве",
+    "hasMetro": false,
+    "genitive": "Москвы"
+  },
+  "region": {
+    "id": 3,
+    "title": "Центральный округ"
+  },
+  "experience_text": "6 лет и 8 месяцев",
+  "experience_month_count": 80,
+  "work_history": [
+    {
+      "town": {
+        "id": 217,
+        "title": "Москва",
+        "declension": "в Москве",
+        "hasMetro": false,
+        "genitive": "Москвы"
+      },
+      "townName": "Москва",
+      "name": "ООО \"Тестирование ПО\"  ПАО \"Тестирование ПО\"",
+      "company_website": null,
+      "company_scope": "Тестирование ПО",
+      "profession": "Специалист по тестированию",
+      "work": "Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение Тестовоое значение ",
+      "achievements": "Тестовоое значение",
+      "type": null,
+      "monthbeg": 1,
+      "monthend": null,
+      "yearbeg": 2019,
+      "yearend": null
+    }
+  ],
+  "base_education_history": [
+    {
+      "institute": {
+        "id": 538,
+        "title": "Тестовое значение"
+      },
+      "town": {
+        "id": 217,
+        "title": "Москва",
+        "declension": "в Москве",
+        "hasMetro": false,
+        "genitive": "Москвы"
+      },
+      "faculty": "Тестовое значение",
+      "profession": "Тестовое значение",
+      "education_type": {
+        "id": 2,
+        "title": "Высшее"
+      },
+      "education_form": null,
+      "yearend": 2016
+    }
+  ],
+  "education_history": [],
+  "contacts_bought": true,
+  "resume_price": 0,
+  "phones": [
+    {
+      "phone": "+2 989 989-98-98",
+      "call_from": "10:00",
+      "call_to": "20:00"
+    }
+  ],
+  "phone1": "+2 989 989-98-98",
+  "timebeg1": "10:00",
+  "timeend1": "20:00",
+  "phone2": null,
+  "timebeg2": null,
+  "timeend2": null,
+  "email": "testqa.test@test.qatest.com",
+  "firstname": "Петр",
+  "middlename": null,
+  "lastname": "Иванов",
+  "name": "Иванов Петр",
+  "social_links": [],
+  "recommendations": null,
+  "date_view": 1756104220,
+  "received_resume_info": {
+    "status": 0,
+    "id_user": 4293819,
+    "id_last_vac": 50941003,
+    "new_event": 90,
+    "source_type": 120,
+    "source_date": 1652802288,
+    "is_lead_source": true,
+    "events": [
+      {
+        "id_resume": 53054147,
+        "id_vac": 50941003,
+        "type": 10,
+        "date_event": 1756104624,
+        "text": "Прислано в 09:50 соискателем на вакансию «Специалист по тестированию»",
+        "vacancy_code": null,
+        "date": null,
+        "description": "на вакансию «Специалист по тестированию»",
+        "type_title": "Прислано в 09:50 соискателем на вакансию «Специалист по тестированию»",
+        "covering_letter": null,
+        "colleague_name": null
+      }
+    ]
+  },
+  "inbox_info": {
+    "resume_status_title": "Входящие",
+    "is_incoming": true,
+    "receipt_way": {
+      "type": 10,
+      "text": "Прислано в 09:50 соискателем на вакансию «Специалист по тестированию»",
+      "date_event": 1756104624,
+      "covering_letter": null,
+      "id_last_vac": 50941003
+    },
+    "last_event_info": {
+      "type": 10,
+      "text": "Прислано в 09:50 соискателем на вакансию «Специалист по тестированию»",
+      "date_event": 1756104624,
+      "covering_letter": null
+    }
+  },
+  "comments": [],
+  "link": "https://www.superjob.ru/resume/231231231213.html",
+  "short_link": "https://superjob.ru/i/123123123",
+  "gender": {
+    "id": 2,
+    "title": "Мужской"
+  },
+  "achievements": null,
+  "additional_info": null,
+  "date_published": 1756104624,
+  "date_last_modified": 1723025086,
+  "profession": "Ведущий специалист по тестированию",
+  "is_archive": false,
+  "timeToUpdate": 3574,
+  "id_user": 136621490,
+  "portfolio": []
+}

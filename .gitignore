@@ -1,0 +1,10 @@
+/.idea
+/.allure
+/target
+/build
+/allure-results
+/out
+*.iml
+*.log
+*.exe
+/src/test/java/ru/t1/consulting/talentforce/utils/DatabaseConnectionManager.java

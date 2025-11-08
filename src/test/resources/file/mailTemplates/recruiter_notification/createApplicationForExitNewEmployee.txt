@@ -1,0 +1,37 @@
+<div class="mozaik-inner" style="max-width: 600px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px 30px; margin: 0px auto; width: 600px; background-color: rgb(250, 250, 250); position: relative;">
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		Коллеги, добрый день
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;">
+			$hrpac_new_eployee_exit_date_exit
+		</strong>
+		в $hrpac_new_eployee_exit_department_name выходит
+		<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;">
+			$hrpac_candidates_last_name $hrpac_candidates_first_name
+		</strong>
+		($hrpac_new_eployee_exit_vacancy_names_name).
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		Ответственный рекрутер: $hrpac_vacancy_assigned_user_name
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		$hrpac_new_eployee_exit_description
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		С уважением, отдел рекрутмента
+	</p>
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+		Письмо отправлено автоматически из системы
+		<a href="https://stand_url/" data-mce-href="https://stand_url/" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;" data-mce-selected="inline-boundary">
+			<strong style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px auto;">
+				TalentForce
+			</strong>
+		</a>
+	</p>
+	<div class="mozaik-clear" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px; height: 0px;"><br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	</div>
+</div>

@@ -1,0 +1,60 @@
+<div class="body" style="margin: 0 auto; font-family: Roboto, sans-serif;">
+	<div class="content" style="padding: 10px 40px 0px 40px; margin: 0px 0px 0px 80px;">
+		<div class="content__title"><br />
+			<p class="text grey" style="color: #808080; font-size: 11pt;">$hrpac_offers_offer_date
+			</p>
+			<p class="subtitle text-center" style="font-size: 12pt; color: #005aaa; margin-bottom: 0px;">
+				<strong>$hrpac_offers_candidate_first_name $hrpac_offers_candidate_middle_name!
+				</strong>
+			</p>
+			<p class="text" style="font-size: 11pt; margin-top: 5px;">Мы будем рады видеть вас в нашей компании и готовы сделать вам предложение о работе.
+			</p>
+			<p class="text" style="font-size: 11pt;">Вы будете работать в должности 
+				<strong> $hrpac_offers_vacancy_names_name
+				</strong> на следующих условиях:
+			</p>
+		</div>
+		<div class="content__reward" style="margin-top: 20px;">
+			<p class="subtitle" style="font-size: 12pt; color: #005aaa; margin: 0px; margin-bottom: 0px;">
+				<strong>Структура подчинения:
+				</strong>
+			</p>
+			<p class="text" style="font-size: 11pt; margin-top: 5px; margin-bottom: 0px;">$line_manager_name_title_sodn Линейный руководитель - $line_manager_name_title $line_manager_name_title_eodn</p>
+			<p class="text" style="font-size: 11pt; margin-top: 5px;">Проект - $vacancy_name_project_link_id.</p>
+		</div>
+		<div class="content__reward" style="margin-top: 20px;">
+			<p class="subtitle" style="font-size: 12pt; color: #005aaa; margin: 0px; margin-bottom: 0px;">
+				<strong>Вознаграждение:
+				</strong>
+			</p>
+			<p class="text" style="font-size: 11pt; margin-top: 5px; margin-bottom: 0px;">$hrpac_offers_salary_sodn Ваша заработная плата составит $hrpac_offers_salary рублей в месяц до вычета налогов. $hrpac_offers_salary_eodn
+			</p>
+			<p class="text" style="font-size: 11pt; margin-top: 5px;">Ежемесячное вознаграждение выплачивается два раза в месяц (аванс и заработная плата).</p>
+			<p class="text" style="font-size: 11pt; margin-top: 20px; margin-bottom: 0px;">$hrpac_offers_probation_sodn В компании установлен испытательный срок продолжительностью $hrpac_offers_probation</p>
+			<p class="text" style="font-size: 11pt; margin-top: 5px;">Ваша заработная плата во время испытательного срока составит $hrpac_offers_salary_during_probation рублей в месяц до вычета налогов. $hrpac_offers_probation_eodn</p>
+			<p class="text" style="font-size: 11pt;">$hrpac_offers_bonuses_sodn Бонусы - $hrpac_offers_bonuses $hrpac_offers_bonuses_eodn</p>
+		</div>
+		<div class="content__tasks" style="margin-top: 20px;">
+			<p class="subtitle" style="font-size: 12pt; color: #005aaa; margin: 0px; margin-bottom: 0px;">
+				<strong>$hrpac_offers_main_tasks_sodn Основные задачи:</strong>
+			</p>
+			<p class="text margin-0" style="margin: 0px; font-size: 11pt; padding-left: 10px; margin-top: 5px;">$hrpac_offers_main_tasks $hrpac_offers_main_tasks_eodn</p>
+		</div>
+		<div class="content__compensation" style="margin-top: 20px;"> </div>
+		<div class="content__conditions" style="margin-top: 0px;">
+			<p class="subtitle" style="font-size: 12pt; color: #005aaa; margin: 0px;">
+				<strong>Режим работы:</strong>
+			</p>
+		</div>
+		<div class="content__duty">
+			<p class="text margin-bottom15" style="font-size: 11pt; margin-top: 5px;">Режим работы на данной позиции: $hrpac_offers_job_mode</p>
+			<p class="text margin-bottom50" style="font-size: 11pt; margin-bottom: 40px;">$hrpac_offers_business_trip</p>
+			<p class="text" style="font-size: 11pt;">
+				<strong>Дата выхода на работу обсуждается дополнительно.
+				</strong>
+			</p>
+		</div>
+		<div class="content__signature" style="margin-top: 40px;">
+		</div>
+	</div>
+</div>

@@ -1,0 +1,16 @@
+<p style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:22.4px;color:#444444;padding:0px;margin:0px;">
+	<span style="font-size:16px;font-family:Arial, Helvetica, sans-serif;line-height:25.6px;color:rgb(68,68,68);padding:0px;margin:0px auto;">
+		<span style="font-size:13.3333px;font-family:Arial, Helvetica, sans-serif;line-height:21.3333px;color:rgb(68,68,68);padding:0px;margin:0px auto;">АТ_КандидатKEY 
+			<span style="color:rgb(104,183,247);font-family:Arial, Helvetica, sans-serif;line-height:22.4px;padding:0px;margin:0px auto;font-size:14px;">
+				 <a href="url/candidates/$hrpac_candidates%5Eid" style="font-family:Arial, Helvetica, sans-serif;line-height:22.4px;color:rgb(0,136,255);padding:0px;margin:0px auto;font-size:14px;">
+				 	<span style="font-size:13.3333px;font-family:Arial, Helvetica, sans-serif;line-height:21.3333px;padding:0px;margin:0px auto;color:rgb(0,136,255);"> $hrpac_candidates^name
+				 	</span>﻿
+				 </a>
+			</span>переведен на этап СБ по вакансии
+		</span> 
+				 <a href="https://new-front.talentforce.ru/vacancies/$hrpac_vacancy_id" style="font-family:Arial, Helvetica, sans-serif;line-height:22.4px;padding:0px;margin:0px auto;color:rgb(104,183,247);font-size:14px;">
+				 <span style="color:rgb(0,136,255);font-family:Arial, Helvetica, sans-serif;line-height:22.4px;padding:0px;margin:0px auto;font-size:13.3333px;">$hrpac_vacancy^name
+				 </span> 
+				</a>
+	</span>
+</p>

@@ -1,0 +1,19 @@
+<div class="mozaik-inner" style="max-width: 600px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px 30px; margin: 0px auto; width: 600px; background-color: rgb(250, 250, 250); position: relative;">
+	<p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+	Оффер кандидата $hrpac_offers_candidate_last_name $hrpac_offers_candidate_first_name</p><p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px;">
+	Дата оффера: $hrpac_offers_offer_date<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Вакансия: $hrpac_offers_vacancy_name<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Должность: $hrpac_offers_vacancy_names_name<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Задачи: $hrpac_offers_main_tasks<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Линейный руководитель: $hrpac_offers_line_manager_name<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Проект: $hrpac_offers_project_name<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	ЗП исп срок: $hrpac_offers_salary_during_probation<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	ЗП: $hrpac_offers_salary<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Бонусы: $hrpac_offers_bonuses<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Испытательный срок: $hrpac_offers_probation<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Способ оформления: $hrpac_offers_layout_form<br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	Режим работы: $hrpac_offers_job_mode
+	</p>
+	<div class="mozaik-clear" style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px; height: 0px;" data-mce-style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: #444444; padding: 0px; margin: 0px; height: 0px;"><br style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 22.4px; color: rgb(68, 68, 68); padding: 0px; margin: 0px auto;">
+	</div>
+</div>

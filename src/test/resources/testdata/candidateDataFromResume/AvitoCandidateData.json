@@ -1,0 +1,47 @@
+{
+  "description": "Ответственность, обязательность, обучаемость",
+  "id": 4659359550,
+  "is_active": true,
+  "is_purchased": false,
+  "params": {
+    "ability_to_business_trip": "Не готов",
+    "address": "Москва, площадь Ленина",
+    "business_area": "IT, интернет, телеком",
+    "driver_licence": "Есть",
+    "driver_licence_category": [
+      "B"
+    ],
+    "education": "Высшее",
+    "education_list": [
+      {
+        "education_stop": "2016",
+        "institution": "Тестовое значение",
+        "specialty": "Тестовое значение"
+      }
+    ],
+    "experience": 6,
+    "experience_list": [
+      {
+        "company": "ООО Т1",
+        "position": "Ведущий специалист по тестированию",
+        "responsibilities": "Тестовое значение Тестовое значение Тестовое значение Тестовое значение Тестовое значение",
+        "work_start": "2019-04-01"
+      }
+    ],
+    "language_list": [
+      {
+        "language": "Английский",
+        "language_level": "Средний"
+      }
+    ],
+    "moving": "Невозможен",
+    "nationality": "Россия",
+    "pol": "Мужской",
+    "schedule": "Полный день"
+  },
+  "salary": 180000,
+  "start_time": "2024-12-20T07:36:14Z",
+  "title": "Ведущий специалист по тестированию",
+  "update_time": "2025-01-19T07:39:33Z",
+  "url": "/ryazan/rezume/veduschiy_spetsialist_po_testirovaniyu_112345678"
+}

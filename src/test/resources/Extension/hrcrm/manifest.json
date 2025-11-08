@@ -1,0 +1,34 @@
+{
+   "author": "Technoserv Consulting",
+   "background": {
+      "persistent": false,
+      "scripts": [ "background.js", "jquery-3.4.1.js" ]
+   },
+   "browser_action": {
+      "default_icon": "icon_128.png",
+      "default_title": "Отправить в T1 TalentForce"
+   },
+   "commands": {
+      "_execute_browser_action": {
+         "suggested_key": {
+            "default": "Alt+S",
+            "linux": "Alt+S",
+            "mac": "Alt+S",
+            "windows": "Alt+S"
+         }
+      }
+   },
+   "description": "Загрузка резюме в T1 TalentForce в 1 клик",
+   "homepage_url": "http://talentforce.ru/",
+   "icons": {
+      "128": "icon_128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4yqhO4iNgredGzi5FJ+0bRV8GPLjbJzgR0hSPer2sXyOo2/B8EaZ17Pl/Ioy7cKHJajYN5OeqQBoIYuEPtAHyVJgePEvBOGSUuxwfXBijaGNPVD8LihWoRhbLlnRCZ7ASEbqxyK0conBWXstQv9f7lKTMf0e9baIZ8HwD7ARwMvndW28wmwOiSIYqn+lIv+lcTbK/y7LkBqDyCGdutimvqrT4MiLBF2jwC4uiQL+2UQIuanj8Ax4PoD/8to8SWcZflCqZH0v01r1oKR7xj8Yt/ijoHqWOaG/gNhbhd89EZj2xXPhbp79oFSuqjhPsDLy+e+kGAEvHQT++v/I+yVRzwIDAQAB",
+   "manifest_version": 2,
+   "name": "T1 TalentForce. Загрузка резюме",
+   "options_page": "options.html",
+   "permissions": [ "\u003Call_urls>", "contextMenus", "activeTab" ],
+   "short_name": "HR Assistant",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2021.07.22.82"
+}
